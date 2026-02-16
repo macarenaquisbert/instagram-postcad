@@ -1,0 +1,177 @@
+━━━━━━━━━━━━━━━━━━━
+
+CONFIGURACIÓN INICIAL GIT (solo 1 vez)
+━━━━━━━━━━━━━━━━━━━
+
+git config --global user.name "TuNombre"
+Define tu nombre en commits.
+
+git config --global user.email "tuemail@gmail.com
+"
+Define tu email en commits.
+
+git config --list
+Muestra toda tu configuración.
+
+git config user.name
+Muestra tu nombre configurado.
+
+git config user.email
+Muestra tu email configurado.
+
+━━━━━━━━━━━━━━━━━━━
+2) NAVEGACIÓN BÁSICA EN TERMINAL
+━━━━━━━━━━━━━━━━━━━
+
+pwd
+Muestra tu ubicación actual.
+
+ls
+Lista archivos y carpetas.
+
+cd nombre_carpeta
+Entrar en carpeta.
+
+cd ..
+Volver atrás.
+
+clear
+Limpiar pantalla.
+
+━━━━━━━━━━━━━━━━━━━
+3) POWERSHELL — CARPETAS
+━━━━━━━━━━━━━━━━━━━
+
+cd Desktop
+Ir al Escritorio.
+
+mkdir nombre_carpeta
+Crear carpeta.
+
+New-Item -ItemType Directory -Name nombre_carpeta
+Crear carpeta como directorio.
+
+dir
+Listar contenido.
+
+━━━━━━━━━━━━━━━━━━━
+4) CREAR REPOSITORIO LOCAL
+━━━━━━━━━━━━━━━━━━━
+
+cd nombre_carpeta
+Entrar en tu proyecto.
+
+git init
+Inicializa Git en la carpeta.
+
+git status
+Ver estado del repositorio.
+
+━━━━━━━━━━━━━━━━━━━
+5) PREPARAR ARCHIVOS
+━━━━━━━━━━━━━━━━━━━
+
+git add nombre_archivo
+Preparar un archivo.
+
+git add .
+Preparar todos los archivos.
+
+━━━━━━━━━━━━━━━━━━━
+6) GUARDAR CAMBIOS
+━━━━━━━━━━━━━━━━━━━
+
+git commit -m "mensaje"
+Guardar cambios en el historial.
+
+━━━━━━━━━━━━━━━━━━━
+7) CONECTAR CON GitHub
+━━━━━━━━━━━━━━━━━━━
+
+git remote add origin URL
+Conecta repo local con remoto.
+
+git remote -v
+Ver remotos conectados.
+
+git remote show origin
+Muestra info detallada del remoto.
+
+git remote remove origin
+Elimina conexión remota.
+
+git remote rename origin nuevo_nombre
+Renombra remoto.
+
+━━━━━━━━━━━━━━━━━━━
+8) RAMA PRINCIPAL
+━━━━━━━━━━━━━━━━━━━
+
+git branch -M main
+Define main como rama principal.
+
+git branch
+Lista ramas.
+
+━━━━━━━━━━━━━━━━━━━
+9) SUBIR A GITHUB (PRIMERA VEZ)
+━━━━━━━━━━━━━━━━━━━
+
+git push -u origin main
+Sube proyecto y vincula rama.
+
+━━━━━━━━━━━━━━━━━━━
+10) FLUJO NORMAL DE TRABAJO
+━━━━━━━━━━━━━━━━━━━
+
+git status
+Ver cambios.
+
+git add .
+Preparar cambios.
+
+git commit -m "mensaje"
+Guardar cambios.
+
+git push
+Subir cambios.
+
+━━━━━━━━━━━━━━━━━━━
+11) TRAER CAMBIOS
+━━━━━━━━━━━━━━━━━━━
+
+git pull
+Descargar cambios del remoto.
+
+━━━━━━━━━━━━━━━━━━━
+12) USAR EN OTRA COMPUTADORA
+━━━━━━━━━━━━━━━━━━━
+
+cd ~/Desktop
+Ir al Escritorio.
+
+git clone URL
+Descargar repositorio.
+
+cd nombre_repo
+Entrar al proyecto.
+
+━━━━━━━━━━━━━━━━━━━
+13) HISTORIAL
+━━━━━━━━━━━━━━━━━━━
+
+git log
+Historial completo.
+
+git log --oneline
+Historial resumido.
+
+━━━━━━━━━━━━━━━━━━━
+CLAVES IMPORTANTES
+━━━━━━━━━━━━━━━━━━━
+
+git init se usa una sola vez por proyecto.
+git clone reemplaza git init.
+Sin commit no hay nada para subir.
+Sin push no se sube a GitHub.
+add → commit → push es el flujo normal.
