@@ -20,14 +20,17 @@ git config user.email
 Muestra tu email configurado.
 
 ━━━━━━━━━━━━━━━━━━━
-2) NAVEGACIÓN BÁSICA EN TERMINAL
+2) Comandos de terminal BÁSICA
 ━━━━━━━━━━━━━━━━━━━
 
 pwd
-Muestra tu ubicación actual.
+Muestra tu ubicación actual de la carpeta.
 
 ls
-Lista archivos y carpetas.
+Muestra los archivos y carpetas que hay en el lugar donde estás.
+
+cd
+Sirve para cambiar de carpeta.
 
 cd nombre_carpeta
 Entrar en carpeta.
@@ -37,6 +40,18 @@ Volver atrás.
 
 clear
 Limpiar pantalla.
+
+mkdir
+Crea una carpeta nueva.
+
+mv
+Mueve archivos o carpetas. También sirve para renombrar.
+
+rm
+Elimina archivos o carpetas.
+
+cp
+Copia archivos o carpetas
 
 ━━━━━━━━━━━━━━━━━━━
 3) POWERSHELL — CARPETAS

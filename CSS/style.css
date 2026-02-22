@@ -1,152 +1,109 @@
-body{
+/* FONDO GENERAL */
+
+body {
+    min-height: 100vh;  /* ocupa toda la pantalla */
     background: linear-gradient(
-        45deg,
-        #f58529,
-        #feda77,
-        #dd2a7b,
-        #8134af,
-        #515bd4
+        45deg,        /* dirección del degradado */
+        #f58529,      /* naranja */
+        #feda77,      /* amarillo */
+        #dd2a7b,      /* rosa */
+        #8134af,      /* violeta */
+        #515bd4       /* azul */
     );
 }
 
-/* CARD */
-div.card {
-    background-color: white;
-    width: 40%;
-    margin: 40px auto;
-    border-radius: 8px;
-    overflow: hidden;
+/* ==================== TITULO ========================= */
+
+h1 {
+    color: rgb(199, 195, 194); /* color del texto */
+    text-align: center;      /* centra el título */
+    font-style: italic;      /* estilo cursiva */
+    margin: 30px 0;          /* espacio arriba y abajo */
+}
+/* ===================== CARD ========================== */
+
+.card {
+    background-color: white; /* fondo blanco */
+    border-radius: 12px;     /* bordes redondeados */
+    overflow: hidden;        /* oculta contenido que se salga */
+    padding: 15px;           /* espacio interno */
+}
+/* ==================== HEADER ========================= */
+
+.header-card {
+    display: flex;           /* pone imagen y texto en línea */
+    align-items: center;     /* centra verticalmente */
+    gap: 12px;               /* espacio entre foto y texto */
+    padding-bottom: 12px;    /* espacio inferior */
+   /* border-bottom: 1px solid #eee;  línea separadora gris */
+    box-shadow: 0 2px 4px rgba(68, 35, 35, 0.05);
 }
 
-/* HEADER */
-div.header-card {
-    padding: 15px;
-    border-bottom: 1px solid #eee;
-
-
+.header-card p {
+    margin: 0;               /* elimina margen automático */
 }
 
-.header-card p{
-    margin: 0;
+/* ================= FOTO DE PERFIL ==================== */
+
+.profile-pic {
+    width: 50px;             /* ancho fijo */
+    height: 50px;            /* alto fijo */
+    border-radius: 50%;      /* la hace circular */
+    object-fit: cover;       /* evita deformación */
 }
 
-/* IMAGEN */
-div.img img{
-    width: 100%;
-    display: block;
+/* ==================== UBICACION ====================== */
+
+.location {
+    color: gray;             /* color gris */
+    font-size: 12px;         /* texto más pequeño */
+}
+/* ================= IMAGEN PRINCIPAL ================== */
+
+.img img {
+    width: 100%;             /* ocupa todo el ancho */
+    display: block;          /* elimina espacio blanco inferior */
+    margin-top: 10px;        /* espacio arriba */
 }
 
-/* CONTENIDO */
-div.content-card {
-    padding: 15px;
+/* =================== CONTENIDO ======================= */
+
+.content-card {
+    padding-top: 10px;       /* espacio superior */
 }
 
-/* ICONOS */
-.icons{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding: 10px 0;
-    margin-bottom:10px;
+/* ===================== ICONOS ======================== */
+
+.icons {
+    display: flex;                 /* pone los iconos en línea */
+    justify-content: space-between;/* separa izquierda y derecha */
+    align-items: center;           /* centra verticalmente */
+    padding: 8px 0;                /* espacio arriba y abajo */
 }
 
-.icons img{
-    width:18px;
+.icons img {
+    width: 20px;                   /* tamaño de iconos */
 }
 
-/* espacio entre iconos de la izquierda */
-.left-icons img{
-    margin-right:10px;
+.left-icons img {
+    margin-right: 10px;            /* espacio entre iconos izquierdos */
 }
 
-/* TEXTO */
-h1{
-    color: rgb(226, 83, 43);
-    text-align: center;
-    font-style: italic;
+/* ===================== TEXTOS ======================== */
+
+.content-card p {
+    margin: 4px 0;         /* reduce espacio entre párrafos */
+    font-size: 14px;       /* tamaño del texto */
+    line-height: 1.3;      /* altura entre líneas */
 }
 
-.hashtags{
-    color: #00376b;
+.content-card p:first-of-type {
+    font-weight: 600;      /* hace más grueso el texto de likes */
 }
 
-.location{
-    color: gray;
-    font-size: 12px; 
-    margin: 0;
+/* ===================== HASHTAGS DE ABAJO====================== */
+
+.hashtags {
+    color: #00376b;        /* azul estilo Instagram */
+    margin-right: 5px;     /* separación entre hashtags */
 }
-
-/* -----------------------------------------------------------------------------*/
-
-/* FOTO DE PERFIL */
-.PERFIL-card{
-    float: left;
-    margin: 15px 10px 0 15px; /* arriba derecha abajo izquierda */
-}
-
-.profile-pic{
-    width:40px;
-    height:40px;
-    border-radius:50%;
-    object-fit:cover;
-}
-
-/* HEADER */
-.header-card{
-    padding:15px;
-    border-bottom:1px solid #eee;
-}
-
-/* TEXTOS */
-.header-card p{
-    margin:0;
-}
-
-/* UBICACIÓN */
-.location{
-    color:gray;
-    font-size:12px;
-}
-
-/* -----------------------------------------------------------------------------*/
-/* textos del contenido */
-
-/* --- ICONOS --- */
-.icons{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding: 5px 0;   /* menos espacio arriba/abajo */
-    margin: 0;        /* elimina espacio extra */
-}
-
-/* tamaño iconos */
-.icons img{
-    width:18px;
-}
-
-/* espacio entre iconos izquierda */
-.left-icons img{
-    margin-right:8px;
-}
-
-/* --- TEXTOS --- */
-.content-card p{
-    margin: 3px 0;
-    line-height:1.25;
-    font-size:14px;
-}
-
-/* likes un poco abajo de los iconos */
-.content-card p:first-of-type{
-    margin-top:6px;
-    font-weight:600;
-}
-
-/* hashtags pegados */
-.hashtags{
-    margin-right:4px;
-}
-
-
-/* -----------------------------------------------------------------------------*/

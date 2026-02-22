@@ -1,0 +1,27 @@
+* HTML semántico *
+
+Son etiquetas que indican qué función cumple cada parte de la página.
+
+<header>
+Encabezado de la página.
+
+<main>
+Contenido principal de la página.
+
+<section>
+Sección de contenido relacionada con un tema.
+
+<article>
+Contenido independiente dentro de la página.
+
+<div>
+Contenedor en bloque sin significado semántico.
+
+<span>
+Contenedor en línea sin significado semántico
+agrupar elementos o texto con el fin de aplicarles estilos CSS o 
+manipularlos con JavaScript sin romper el flujo del diseño
+
+
+-----------------------------------------------------------------------
+clase 3 

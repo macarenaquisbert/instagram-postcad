@@ -3,57 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--CSS-->
     <link rel="stylesheet" href="./CSS/style.css"> 
+    <!-- link de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">    
+    <!--bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
     <title>Instagram</title>
 </head>
 
 <body>
 
-<h1>Instagram Postcard</h1>
-    
-<div class="card">
+<!-- GRID SYSTEM -->
+<div class="container mt-3">
+    <div class="row justify-content-center">
+        <div class="col-md-4">
 
-    <div class="PERFIL-card">
-    <img class="profile-pic" src="/Img de perfil/FOTO.png">
-    </div>
+<h1 class="text-center">Instagram Postcard</h1>
 
-    <!-- Header con usuario -->
+<div class="card p-6">
+
+    <!-- Header -->
     <div class="header-card">
-        <p><b>maky_qc</b></p>
-        <p class="location"> Ciudad Autónoma de Buenos Aires Argentina</p>
+        <img class="profile-pic" src="/Img de perfil/FOTO.png">
+
+        <div class="user-info">
+            <p><b>maky_qc</b></p>
+            <p class="location">Ciudad Autónoma de Buenos Aires Argentina</p>
+        </div>
     </div>
 
     <!-- Imagen -->
     <div class="img">
-        <img src="/Post/DEYSI.png" alt="">
+        <img src="/Post/DEYSI.png" class="img-fluid" alt="">
     </div>
+<!-- ICONOS CON IMAGEN (ANTES USABAS ESTOS) 
+    Contenido 
+    <div class="content-card">
 
-  <!-- Contenido -->
+        <div class="icons">
+            <div class="left-icons">
+                <img src="/Img/corazon.png">
+                <img src="/Img/chat.png">
+                <img src="/Img/enviar.png">
+            </div>
+
+            <div class="right-icon">
+                <img src="/Img/guardar.png">
+            </div>
+        </div> -->
+
+        <!-- ================= CONTENIDO DEL POST ================= -->
 <div class="content-card">
 
+    <!--  ICONOS -->
     <div class="icons">
+
+        <!--ICONOS DEL LADO IZQUIERDO -->
         <div class="left-icons">
-            <img src="/Img/corazon.png">
-            <img src="/Img/chat.png">
-            <img src="/Img/enviar.png">
+
+            <!-- ICONOS CON FONT AWESOME (AHORA USAMOS ESTOS) -->
+            <i class="fa-regular fa-heart"></i>      <!-- corazón -->
+            <i class="fa-regular fa-comment"></i>    <!-- comentario -->
+            <i class="fa-regular fa-paper-plane"></i><!-- enviar -->
+
         </div>
 
+        <!-- ===== ICONO DEL LADO DERECHO ===== -->
         <div class="right-icon">
-            <img src="/Img/guardar.png">
+
+            <!-- ICONO CON IMAGEN (ANTES) -->
+            <!-- <img src="/Img/guardar.png" alt="guardar"> -->
+
+            <!-- ICONO CON FONT AWESOME (AHORA) -->
+            <i class="fa-regular fa-bookmark"></i>   <!-- guardar -->
+
         </div>
+
     </div>
 
-    <p>&hearts; 1000 Likes</p>
-    <p><b>maky_qc</b> Con mi fiel amiga</p>
-    <p>
-        <span class="hashtags">#perros</span>
-        <span class="hashtags">#mascotas</span>
-        <span class="hashtags">#amorrr</span>
-        <span class="hashtags">#cute</span>
-    </p>
-     
+        <p><i class="fa-solid fa-heart"></i> 1000 Likes</p>
+        <p><b>maky_qc</b> Con mi fiel amiga</p>
+
+        <p>
+            <span class="hashtags">#perros</span>
+            <span class="hashtags">#mascotas</span>
+            <span class="hashtags">#amorrr</span>
+            <span class="hashtags">#cute</span>
+        </p>
+
+    </div>
+
 </div>
 
+        </div>
+    </div>
+</div>
 
 </body>
 </html>
